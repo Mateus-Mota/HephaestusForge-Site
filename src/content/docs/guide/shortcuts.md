@@ -3,14 +3,14 @@ title: Keyboard Shortcuts
 description: Quick reference of global, GDD editor, and Kanban keyboard shortcuts inside HephaestusForge.
 ---
 
-Master these shortcuts to move between your GDD, Kanban board, 37 Studios, and Godot 4 without leaving the keyboard.
+Master these shortcuts to move between your GDD, Kanban board, 36 Studios, and the configured game engine without leaving the keyboard.
 
 ## Global Navigation & Engine
 
 | Shortcut | Action |
 | :--- | :--- |
 | `Ctrl + K` | Open the **Command Palette** (jump to modules, docs, tasks, studios, and Kenney tools) |
-| `F5` | **Play** — launch the active project directly in Godot 4 |
+| `F5` | **Play** — launch the active project in the configured engine (for example Godot 4) |
 | `Ctrl + ,` | Open **Project & Workbench Settings** |
 | `Escape` | Close active modal, studio dialog, or Command Palette |
 | `?` *(top bar)* | Open contextual in-app help for the active screen |

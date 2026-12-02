@@ -27,16 +27,20 @@ Pin only the 3–5 modules you touch every day and use **`Ctrl+K`** (Command Pal
 | **GDD** | Living game design docs in Markdown with CodeMirror 6 and `[[WikiLinks]]`. | `Ctrl+S` saves atomically; `Alt+←` / `Alt+→` navigates history. |
 | **Kanban** | 5-lane task board (*Backlog, Active, Review, Blocked, Done*). | Drag cards across lanes manually or use `Alt+←` / `Alt+→` on a focused card. |
 | **Project Map** | High-level view connecting tasks, GDDs, ADRs, and production pipeline. | Switch between **Map** and **Board** views at the top. |
-| **Studios** | 37 built-in authoring studios + **External Generators** (Kenney). | Press `Ctrl+K` to jump straight to any studio. |
-| **Flows (Dialogues & Quests)** | Visual node editor for dialogues, quests, and FSMs with live simulator & Godot/Yarn/Dialogic export. | Use **Simulate Flow** to test branches and variables before exporting. |
+| **Studios** | 36 built-in authoring studios + **External Generators** (Kenney). | Press `Ctrl+K` to jump straight to any studio. |
+| **Flows (Dialogues & Quests)** | Visual node editor for dialogues, quests, and FSMs with live simulator and format-specific exports. | Use **Simulate Flow** to test branches and variables before exporting. |
 | **Prompt Studio** | AI prompt templates that inject live project context (GDD, tasks, ADRs, roles, skills). | Toggle **Focus** mode to collapse the sidebar while reviewing prompts. |
 | **AI Skills** | Manage `.agents/skills/`, `.agents/roles/`, Public Hub, and **Public Tools Radar**. | Enable or disable skills per milestone without deleting files. |
 | **Decisions (ADRs)** | Formal Architecture Decision Records for your game. | Click **Analyze with AI** to review trade-offs in Prompt Studio. |
 
+## 2. Resizable Workspaces
+
+The main workspaces use draggable dividers to balance document, preview and inspector space. In v0.6.0, this behavior is being standardized across Chat, Preview split-view, GDD, Kanban, Studios, Project Map and the Creation Ritual. Panel widths are workspace-specific and persist during the session.
+
 ## 3. Essential Shortcuts
 
 - **`Ctrl+K`**: Command Palette (jump to modules, docs, tasks, studios, and Kenney tools).
-- **`F5`**: Run your game in the configured engine (e.g., Godot 4).
+- **`F5`**: Run your game in the configured engine (e.g., Godot 4, Unity, Raylib or Roblox).
 - **`Ctrl+,`**: Open Project & Workbench Settings.
 - **`?`** (top-bar help button): Open contextual in-app help for the active screen.
 

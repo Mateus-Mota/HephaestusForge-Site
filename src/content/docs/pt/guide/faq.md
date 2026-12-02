@@ -32,7 +32,7 @@ No momento, os instaladores oficiais são compilados e testados para **Windows 1
 Não. Para respeitar as diretrizes de redistribuição e manter o instalador leve, o HephaestusForge lê **sua própria pasta local** com os arquivos `.zip` baixados em [kenney.nl/assets](https://kenney.nl/assets). Veja o passo a passo de 2 minutos em [Assets, Starter Packs & Ferramentas](/pt/guide/assets-and-starter-packs/).
 
 ### Posso usar comercialmente os arquivos exportados pelos Estúdios?
-Sim. Os arquivos gerados pelos 37 estúdios internos (`.tres`, `.tscn`, `.gd`, `.gdshader`, `.wav`, `.json`, `.md`) pertencem a você. Ao usar Starter Packs de terceiros (como os kits CC0 do Kenney), confira `.forge/starter_assets.json` para rastreabilidade de licença.
+Sim. Os arquivos gerados pelos 36 estúdios internos (`.tres`, `.tscn`, `.gd`, `.gdshader`, `.wav`, `.json`, `.md` e outros formatos compatíveis com engines) pertencem a você. Ao usar Starter Packs de terceiros (como os kits CC0 do Kenney), confira `.forge/starter_assets.json` para rastreabilidade de licença.
 
 ---
 

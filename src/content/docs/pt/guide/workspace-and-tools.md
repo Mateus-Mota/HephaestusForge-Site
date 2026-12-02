@@ -27,16 +27,20 @@ Fixe apenas os 3 a 5 módulos que você usa todo dia e use **`Ctrl+K`** (Paleta 
 | **GDD** | Documentação viva do jogo em Markdown com CodeMirror 6 e `[[WikiLinks]]`. | `Ctrl+S` salva atomicamente; `Alt+←` / `Alt+→` navega no histórico. |
 | **Kanban** | Gestão de tarefas em 5 raias (*Backlog, Em Andamento, Em Revisão, Bloqueado, Concluído*). | Arraste cards manualmente entre colunas ou use `Alt+←` / `Alt+→` no card focado. |
 | **Mapa do Projeto** | Visão macro ligando tarefas, GDDs, ADRs e esteira de produção. | Alterne entre modo **Mapa** e **Quadro** no topo. |
-| **Estúdios (a Oficina)** | 37 bancadas internas (Sprites, Shaders, HUD, Tilemap, Combate, Áudio, Loot) + **Geradores & externos** (Kenney). | Use `Ctrl+K` para abrir qualquer estúdio direto pelo teclado. |
-| **Diálogos & Quests (Flow)** | Editor visual de árvores de diálogo, quests e FSM com simulador interativo e exportação Godot/Yarn/Dialogic. | Clique em **Simular Fluxo** para testar variáveis e ramificações antes de exportar. |
+| **Estúdios (a Oficina)** | 36 bancadas internas (Sprites, Shaders, HUD, Tilemap, Combate, Áudio, Loot) + **Geradores & externos** (Kenney). | Use `Ctrl+K` para abrir qualquer estúdio direto pelo teclado. |
+| **Diálogos & Quests (Flow)** | Editor visual de árvores de diálogo, quests e FSM com simulador interativo e exportações específicas da engine. | Clique em **Simular Fluxo** para testar variáveis e ramificações antes de exportar. |
 | **Prompt Studio** | Templates de IA que injetam contexto vivo (GDD, tarefas, ADRs, papéis e skills). | Use **Foco** para recolher a barra lateral e **Editar** para ajustes rápidos. |
 | **Skills de IA** | Gestão de `.agents/skills/`, papéis em `.agents/roles/`, Hub Público e **Radar de Ferramentas Públicas**. | Ative ou desative skills por fase do projeto sem apagar arquivos. |
 | **Decisões (ADRs)** | Registro formal de decisões arquiteturais do projeto. | Clique em **Analisar com IA** para revisar trade-offs no Prompt Studio. |
 
+## 2. Workspaces com Painéis Redimensionáveis
+
+Os principais workspaces usam divisórias arrastáveis para equilibrar documentação, preview e inspetor. Na v0.6.0, esse comportamento está sendo padronizado no Chat, Preview dividido, GDD, Kanban, Estúdios, Mapa do Projeto e Ritual de Criação. As larguras são específicas de cada workspace e persistem durante a sessão.
+
 ## 3. Atalhos Essenciais
 
 - **`Ctrl+K`**: Paleta de Comandos (abre módulos, documentos, tarefas, estúdios e geradores Kenney).
-- **`F5`**: Executa o projeto na engine configurada (ex.: Godot).
+- **`F5`**: Executa o projeto na engine configurada (ex.: Godot, Unity, Raylib ou Roblox).
 - **`Ctrl+,`**: Abre as Configurações do Projeto & Estação de Trabalho.
 - **`?`** (botão de ajuda no topo): Abre a ajuda contextual da tela atual.
 

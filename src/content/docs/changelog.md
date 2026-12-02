@@ -3,6 +3,17 @@ title: Changelog
 description: Release history and key improvements for HephaestusForge.
 ---
 
+## `v0.6.0` · In development · Browser-first hybrid studios
+
+### Planned direction
+- **Browser/HTML5 as the current tactical focus:** faster AI-assisted iteration and Preview workflows without changing the workbench's multi-engine identity.
+- **Explicit optional Web library selection:** the Creation Ritual offers no library, Three.js, Babylon.js, Phaser or “decide later,” with no 3D library forced by default.
+- **Studios as a visual view of AI work:** `.forge/*.json` contracts and Studio sidecars connect generated assets, tuning and preview behavior to inspectable visual controls.
+- **Resizable panels across the app:** standardized drag handles and persisted widths for Chat, Preview split-view, GDD, Kanban, Studios, Project Map and the Creation Ritual.
+- **Expanded Creation Ritual:** richer visual references for shape and camera, real reference games, and an early project summary/contract before forging.
+
+---
+
 ## `v0.5.0` (November 2026) · VibeCoding First: Main Chat & AI in Studios
 
 ### New

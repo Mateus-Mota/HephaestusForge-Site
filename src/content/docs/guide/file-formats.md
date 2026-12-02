@@ -57,6 +57,6 @@ Tracks every local Starter Pack applied to the project:
 
 ## Studio Exports (Engine-Native)
 
-Every one of the **37 built-in studios** writes standard files directly to disk — never locked inside a project archive:
+Every one of the **36 built-in studios** writes standard files directly to disk — never locked inside a project archive:
 - **Godot 4 native**: `.tres` (`SpriteFrames`, `TileSet`, `AudioBusLayout`), `.tscn` (HUDs, scenes), `.gd` (scripts), `.gdshader` (2D VFX & transitions), and `project.godot` (Input Map).
 - **Universal formats**: `.wav` (SFX Synthesizer), `.png` (sprites/atlases), `.json` (dialogues, quests, loot tables, frame data, inventories), and Yarn/Dialogic exports.
