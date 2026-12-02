@@ -9,7 +9,7 @@ Este guia cobre o caminho mais curto entre abrir o **HephaestusForge** pela prim
 
 - **Sistema Operacional**: Windows 10/11 (x64) com WebView2 Runtime (já incluso no Windows 11).
 - **Engine de Jogo** *(opcional — escolha a engine do seu projeto)*:
-  - Exemplos: **Godot 4.x**, **Unity**, **Unreal Engine**, **Raylib**, **Roblox**, **Love2D** ou uma engine própria.
+  - O Ritual oferece **Godot 4**, **HTML5/Canvas**, **Roblox Studio (Rojo)**, **Raylib/C++** e **Custom/Outra** para engines externas como **Unity**, **Unreal Engine** e **Love2D**.
   - Quando houver suporte ao lançamento direto, abra o menu da engine na barra superior e selecione **Configurar Executável da Engine...**.
 - **Git** *(opcional)*: habilita branch por tarefa, status em tempo real e commit assistido no Kanban.
 - **Biblioteca local de Starter Packs (Kenney CC0)** *(opcional)*: permite começar um projeto novo já com sprites, tiles e áudio prontos — veja o passo a passo em [Biblioteca Local de Assets & Starter Packs](/pt/guide/assets-and-starter-packs/).
@@ -17,8 +17,8 @@ Este guia cobre o caminho mais curto entre abrir o **HephaestusForge** pela prim
 ## 2. Criando um Novo Jogo pelo Ritual
 
 1. No **Menu Principal**, clique em **Novo Jogo** (ou abra um workspace existente).
-2. Informe o **nome do projeto**, a **pasta de destino** e a **engine alvo** (ex.: Godot 4, Unity, Raylib ou Browser/HTML5).
-3. Ao escolher **Browser/HTML5**, selecione entre nenhuma biblioteca Web, Three.js, Babylon.js, Phaser ou decidir depois. A escolha é opcional e nenhuma biblioteca 3D é imposta.
+2. Informe o **nome do projeto**, a **pasta de destino** e uma das opções de engine do Ritual: **Godot 4**, **HTML5/Canvas**, **Roblox Studio (Rojo)**, **Raylib/C++** ou **Custom/Outra**.
+3. Ao escolher **HTML5/Canvas**, selecione entre nenhuma biblioteca Web, Three.js, Babylon.js, Phaser ou decidir depois. A escolha é opcional e nenhuma biblioteca 3D é imposta.
 4. *(Opcional)* Escolha um **Starter Pack** da sua biblioteca local de kits Kenney.
 5. Ao finalizar o Ritual, o HephaestusForge gera automaticamente:
    - Estrutura de documentação viva (`docs/gdd/`, `docs/coordination/tasks/`, `docs/coordination/decisions/`).

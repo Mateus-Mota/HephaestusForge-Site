@@ -9,7 +9,7 @@ This guide covers the fastest path from opening **HephaestusForge** for the firs
 
 - **Operating System**: Windows 10/11 (x64) with WebView2 Runtime (pre-installed on Windows 11).
 - **Game Engine** *(optional — choose the engine for your project)*:
-  - Examples include **Godot 4.x**, **Unity**, **Unreal Engine**, **Raylib**, **Roblox**, **Love2D**, or a custom engine.
+  - The Ritual offers **Godot 4**, **HTML5/Canvas**, **Roblox Studio (Rojo)**, **Raylib/C++**, and **Custom/Other** for external engines such as **Unity**, **Unreal Engine**, and **Love2D**.
   - When direct launch is available, open the engine menu in the top bar and select **Configure Engine Executable...**.
 - **Git** *(optional)*: enables per-task branches, live status, and assisted commits from Kanban.
 - **Local Kenney Starter Packs Library (CC0)** *(optional)*: bootstraps new projects with ready-to-use sprites, tiles, and audio — see [Local Assets, Starter Packs & External Tools](/guide/assets-and-starter-packs/).
@@ -17,8 +17,8 @@ This guide covers the fastest path from opening **HephaestusForge** for the firs
 ## 2. Creating a New Game via the Ritual
 
 1. From the **Main Menu**, click **New Game** (or open an existing workspace).
-2. Enter your **project name**, **destination folder**, and **target engine** (e.g., Godot 4, Unity, Raylib, or Browser/HTML5).
-3. If you select **Browser/HTML5**, choose whether to start with no Web library, Three.js, Babylon.js, Phaser or decide later. This choice is optional and no 3D library is forced.
+2. Enter your **project name**, **destination folder**, and one of the Ritual's engine options: **Godot 4**, **HTML5/Canvas**, **Roblox Studio (Rojo)**, **Raylib/C++**, or **Custom/Other**.
+3. If you select **HTML5/Canvas**, choose whether to start with no Web library, Three.js, Babylon.js, Phaser or decide later. This choice is optional and no 3D library is forced.
 4. *(Optional)* Pick a **Starter Pack** from your local Kenney library.
 5. When the Ritual finishes, HephaestusForge automatically generates:
    - Living documentation structure (`docs/gdd/`, `docs/coordination/tasks/`, `docs/coordination/decisions/`).
