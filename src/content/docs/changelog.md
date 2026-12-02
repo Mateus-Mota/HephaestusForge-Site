@@ -3,6 +3,19 @@ title: Changelog
 description: Release history and key improvements for HephaestusForge.
 ---
 
+## `v0.5.0` (November 2026) · VibeCoding First: Main Chat & AI in Studios
+
+### New
+- **Main AI Chat & unified side drawer**: AI Chat is now the primary screen (`Ctrl+J`), sharing conversation history, active agent and context chips with the side drawer, with a responsive two-column widescreen layout, resizable composer and one-click shortcuts to GDD, Kanban, Studios and Godot.
+- **Generate with AI in Studios (read-only mode) + Agent Picker**: Dialogue, Quest, Skill Tree and Lore (Codex/GDD) studios can generate structured JSON directly from the active AI agent (Claude Code, Antigravity, Gemini, OpenCode or Codex) with explicit model selection and project-theme context.
+- **Think through your game with AI in Nova encomenda**: interactive ideation panel, per-field ✨ suggestions, starter-pack suggestions from your Resource Library, open Spark Tags catalog with reference games (Hades, Celeste, Stardew Valley, Hollow Knight), and handoff straight into the project's Chat.
+- **Genre-aware starter HUD & Main Menu Settings**: peaceful genres (Tycoon, Cozy, Narrative, Simulation, Puzzle) start with clean resource counters instead of a combat HP bar; Settings are accessible directly from the Main Menu to configure default project and Resource Library folders.
+
+### Fixes
+- Friendly external-tool-missing alerts with direct download/configuration actions, Unicode/Windows-safe project folder slugs, `Tilesheet.txt` grid/spacing inference in Sprite Studio, neutral AI labels, Godot version auto-detection and stale MCP connection recovery.
+
+---
+
 ## `v0.4.0` (November 2026) · AI integration
 
 ### New
