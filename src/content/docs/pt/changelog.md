@@ -3,6 +3,19 @@ title: Changelog
 description: Histórico de lançamentos e principais melhorias do HephaestusForge.
 ---
 
+## `v0.5.0` (Novembro 2026) · VibeCoding First: Chat Principal & IA nos Estúdios
+
+### Novidades
+- **Chat com a IA como tela principal e gaveta sincronizada**: o Chat (`Ctrl+J`) passa a ser a tela inicial, compartilhando histórico, agente ativo e chips de contexto com o painel lateral, com layout responsivo em duas colunas widescreen, compositor redimensionável e atalhos diretos para GDD, Kanban, Estúdios e Godot.
+- **Gerar com IA nos Estúdios (modo só leitura) + Seletor de Agente**: os assistentes de Diálogo, Missões, Árvore de Habilidades e Lore (Codex/GDD) geram JSON direto na prévia usando o agente selecionado (Claude Code, Antigravity, Gemini, OpenCode ou Codex) e contextualizados no tema do projeto ativo.
+- **Pensar o jogo com a IA na Nova encomenda**: painel de ideação, sugestões ✨ por campo, sugestão de pacotes da Biblioteca de Recursos, catálogo completo de centelhas com jogos de referência (Hades, Celeste, Stardew Valley, Hollow Knight) e continuidade direta no Chat do projeto.
+- **HUD inicial adaptado ao gênero e Configurações no Menu principal**: gêneros pacíficos (Tycoon, Cozy, Narrativa, Simulador, Puzzle) iniciam com contadores de recursos em vez de barra de HP de combate; acesso direto às Configurações no Menu principal para pasta padrão de projetos e Biblioteca de Recursos.
+
+### Correções
+- Alertas amigáveis para ferramentas externas ausentes com botão de download/configuração, normalização Unicode e proteção contra nomes reservados do Windows na Bigorna, leitura de `Tilesheet.txt` no Estúdio de Sprites, rótulos neutros de IA, detecção da versão real do Godot e reconexão MCP automática.
+
+---
+
 ## `v0.4.0` (Novembro 2026) · Integração com IA
 
 ### Novidades
