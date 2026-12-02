@@ -8,9 +8,9 @@ Este guia explica como conectar seu executável do **Godot 4** ao **HephaestusFo
 ## 1. Configurando o Godot 4 no HephaestusForge
 
 1. Baixe o **Godot 4.x** (Standard ou .NET) em [godotengine.org](https://godotengine.org/).
-2. No HephaestusForge, abra **Configurações** (engrenagem no canto inferior esquerdo) → aba **Ferramentas**.
-3. No campo **Caminho do Executável Godot**, selecione o arquivo `Godot_v4.x_win64.exe` (preferencialmente a versão normal ou `_console.exe` para capturar logs detalhados).
-4. Clique em **Salvar**. A partir desse momento:
+2. Abra o menu da engine na barra superior e selecione **Configurar Executável da Engine...**.
+3. Selecione o arquivo `Godot_v4.x_win64.exe` (preferencialmente a versão normal ou `_console.exe` para capturar logs detalhados).
+4. Confirme o caminho. A partir desse momento:
    - **Play (`F5`)** na barra superior ou dentro de qualquer tarefa do Kanban executa o jogo diretamente.
    - **Abrir no Editor** abre o projeto completo no editor do Godot 4.
 
@@ -41,7 +41,7 @@ meu-jogo/
 ## 3. Solução de Problemas Comuns (Windows)
 
 ### "Botão Play (F5) não abre o jogo"
-- Verifique em **Configurações → Ferramentas** se o caminho do Godot 4 aponta para o `.exe` válido (e não para a pasta).
+- Abra o menu da engine na barra superior e selecione **Configurar Executável da Engine...** para confirmar se o caminho do Godot 4 aponta para o `.exe` válido (e não para a pasta).
 - Confirme que existe um arquivo `project.godot` na raiz do workspace ativo.
 
 ### "Os assets do Starter Pack não apareceram ao criar um projeto"

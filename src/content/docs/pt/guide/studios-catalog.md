@@ -1,9 +1,9 @@
 ---
 title: Catálogo de Estúdios da Forja (Blocos A–H)
-description: Visão prática de todos os 37 estúdios autorais internos do HephaestusForge e dos arquivos gerados para Godot 4.
+description: Visão prática dos estúdios autorais internos do HephaestusForge e dos arquivos exportados por engine.
 ---
 
-O módulo **Estúdios** reúne todas as 37 ferramentas autorais internas do **HephaestusForge** em uma bancada unificada, organizada por disciplina de produção. Cada estúdio grava artefatos diretamente na pasta do projeto (*file-over-app*) prontos para consumo na engine (especialmente **Godot 4**).
+O módulo **Estúdios** reúne as 36 ferramentas autorais internas canônicas do **HephaestusForge** em uma bancada unificada, organizada por disciplina de produção. Cada estúdio grava artefatos diretamente na pasta do projeto (*file-over-app*), com Godot 4 como exemplo de integração completa e formatos adequados a outras engines.
 
 ## Como usar os Estúdios no fluxo diário
 

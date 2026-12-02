@@ -1,9 +1,9 @@
 ---
 title: Studios Catalog (Blocks A–H)
-description: Practical overview of all 37 built-in studios inside HephaestusForge and the files they export for Godot 4.
+description: Practical overview of the built-in studios inside HephaestusForge and the engine-aware files they export.
 ---
 
-The **Studios** module unifies all 37 internal authoring tools inside **HephaestusForge**, organized by production discipline. Every studio writes real files directly into your project (*file-over-app*) ready for **Godot 4** and other engines.
+The **Studios** module unifies all 36 canonical internal authoring tools inside **HephaestusForge**, organized by production discipline. Every studio writes real files directly into your project (*file-over-app*), with Godot 4 as a first-class example and formats suitable for other engines.
 
 ## Daily Studio Workflow
 

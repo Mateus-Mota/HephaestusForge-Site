@@ -1,14 +1,14 @@
 ---
 title: HephaestusForge
-description: File-over-app desktop workbench for indie game development — live GDD, Kanban, Knowledge Graph, 37 built-in studios, and direct Godot 4 integration.
+description: File-over-app desktop workbench for indie game development — live GDD, Kanban, Knowledge Graph, 36 built-in studios, Browser/HTML5 Preview, and multi-engine workflows.
 template: splash
 editUrl: false
 head:
   - tag: title
-    content: HephaestusForge — File-over-App Workbench for Godot 4
+    content: HephaestusForge — File-over-App Workbench for Game Development
 hero:
   title: HephaestusForge
-  tagline: Your file-over-app desktop workbench for game development — live GDD, Kanban, Knowledge Graph, 37 built-in studios, and one-click Godot 4 Play (F5).
+  tagline: Your file-over-app desktop workbench for game development — live GDD, Kanban, Knowledge Graph, 36 built-in studios, Browser/HTML5 Preview, and engine-aware workflows.
   image:
     file: ../../assets/forge-hero.svg
     alt: HephaestusForge glowing forge emblem
@@ -33,14 +33,14 @@ import LandingFooter from '../../components/LandingFooter.astro';
   <span class="forge-badge forge-badge--accent">v0.5.0 • Windows 10/11 (x64)</span>
   <span class="forge-badge">Tauri v2 + Rust (~10 MiB)</span>
   <span class="forge-badge">100% File-over-App</span>
-  <span class="forge-badge">Godot 4 Ready</span>
+  <span class="forge-badge">Multi-engine</span>
 </div>
 
 <div class="forge-section-head">
   <span class="forge-eyebrow">Workbench</span>
 </div>
 
-## Inside the Workbench — 37 Built-in Studios
+## Inside the Workbench — 36 Built-in Studios
 
 <StudiosShowcase lang="en" />
 
@@ -54,8 +54,11 @@ import LandingFooter from '../../components/LandingFooter.astro';
   <Card title="100% File-over-App (Zero Lock-in)" icon="document">
     Every GDD document, Kanban task, ADR, dialogue flow, and AI skill lives in plain `.md` and `.json` files inside your game's Git repository. No proprietary database.
   </Card>
-  <Card title="37 Built-in Studios + Godot 4" icon="puzzle">
+  <Card title="36 Built-in Studios + Multi-engine Exports" icon="puzzle">
     Sprite Animation, 2D Shader VFX, HUD Layout, Tilemap Collision, SFX Synthesizer, Combat Frame Data, Dialogues, Camera Zones, and 2D Parallax — exporting `.tres`, `.tscn`, `.gd`, and `.gdshader` straight to your project.
+  </Card>
+  <Card title="Browser/HTML5 Preview" icon="rocket">
+    Iterate through the browser preview with Canvas 2D or WebGL and choose no library, Three.js, Babylon.js, Phaser or decide later in the Creation Ritual — no library is forced by default.
   </Card>
   <Card title="Kanban Linked to Git & Play (F5)" icon="approve-check-circle">
     Drag-and-drop task lanes backed by flat JSON files (LexoRank), per-task Git branch suggestions, and instant `F5` engine launch right from any task.

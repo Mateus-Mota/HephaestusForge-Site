@@ -3,6 +3,17 @@ title: Changelog
 description: Histórico de lançamentos e principais melhorias do HephaestusForge.
 ---
 
+## `v0.6.0` · Em desenvolvimento · Estúdios híbridos com foco em Browser
+
+### Direção planejada
+- **Browser/HTML5 como foco tático atual:** iteração assistida por IA e Preview mais rápidos, sem abandonar o suporte multi-engine da plataforma.
+- **Biblioteca Web opcional escolhida explicitamente:** o Ritual oferece nenhuma biblioteca, Three.js, Babylon.js, Phaser ou “decidir depois”, sem impor uma biblioteca 3D por padrão.
+- **Estúdios como visor visual da IA:** contratos `.forge/*.json` e arquivos laterais dos Estúdios conectam assets, tuning e Preview ao que a IA gera no projeto.
+- **Painéis redimensionáveis em toda a aplicação:** divisórias arrastáveis e larguras persistidas no Chat, Preview dividido, GDD, Kanban, Estúdios, Mapa e Ritual de criação.
+- **Ritual de criação expandido:** referências visuais de forma e câmera, jogos reais de referência e resumo/contrato inicial antes de forjar o projeto.
+
+---
+
 ## `v0.5.0` (Novembro 2026) · VibeCoding First: Chat Principal & IA nos Estúdios
 
 ### Novidades

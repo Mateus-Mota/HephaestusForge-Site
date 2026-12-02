@@ -60,5 +60,5 @@ Em **Configurações → Ferramentas & Softwares**, **Estúdios → Geradores & 
 - Atalhos para **PMDCollab SpriteCollab**, **Kenney.nl**, **Quaternius**, **BeepBox**, **Chiptone**, **AudioMass** e **Jfxr**.
 
 :::note[Quer abrir um estúdio interno a partir do Catálogo de Assets?]
-Desde a `v0.3.0`, todas as 37 ferramentas internas ficam unificadas em **Estúdios**. Use o botão **Abrir Estúdios →** no cabeçalho do Catálogo de Assets ou pressione `Ctrl+K` para ir direto ao estúdio desejado.
+Os 36 estúdios internos canônicos ficam unificados em **Estúdios**. Use o botão **Abrir Estúdios →** no cabeçalho do Catálogo de Assets ou pressione `Ctrl+K` para ir direto ao estúdio desejado.
 :::

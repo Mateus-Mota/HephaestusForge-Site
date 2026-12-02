@@ -57,6 +57,6 @@ Rastreia cada Starter Pack local aplicado ao projeto:
 
 ## Artefatos Exportados pelos Estúdios
 
-Cada um dos **37 estúdios internos** grava arquivos nativos direto no disco — nunca presos em um formato proprietário:
+Cada um dos **36 estúdios internos** grava arquivos nativos direto no disco — nunca presos em um formato proprietário:
 - **Nativos Godot 4**: `.tres` (`SpriteFrames`, `TileSet`, `AudioBusLayout`), `.tscn` (HUDs e cenas), `.gd` (scripts), `.gdshader` (VFX 2D e transições) e `project.godot` (Input Map).
 - **Formatos universais**: `.wav` (Sintetizador SFX), `.png` (sprites/atlas), `.json` (diálogos, quests, loot tables, frame data, inventário) e exportações Yarn/Dialogic.

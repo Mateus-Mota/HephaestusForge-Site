@@ -32,7 +32,7 @@ Currently, official installers are built and tested for **Windows 10/11 (x64)** 
 No. To respect redistribution guidelines and keep the installer tiny, HephaestusForge reads **your own local folder** of `.zip` packs downloaded from [kenney.nl/assets](https://kenney.nl/assets). See [Local Assets & Starter Packs](/guide/assets-and-starter-packs/) for the 2-minute setup.
 
 ### Can I use the exported files commercially?
-Yes. Files you create in HephaestusForge's 37 built-in studios (`.tres`, `.tscn`, `.gd`, `.gdshader`, `.wav`, `.json`, `.md`) belong to you. When using third-party Starter Packs (such as Kenney CC0 kits), check `.forge/starter_assets.json` for license traceability.
+Yes. Files you create in HephaestusForge's 36 built-in studios (`.tres`, `.tscn`, `.gd`, `.gdshader`, `.wav`, `.json`, `.md`, and other engine-aware formats) belong to you. When using third-party Starter Packs (such as Kenney CC0 kits), check `.forge/starter_assets.json` for license traceability.
 
 ---
 

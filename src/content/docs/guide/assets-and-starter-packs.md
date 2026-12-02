@@ -59,5 +59,5 @@ In **Settings → Tools & Software**, **Studios → Generators & External**, and
 - Quick shortcuts to **PMDCollab SpriteCollab**, **Kenney.nl**, **Quaternius**, **BeepBox**, **Chiptone**, **AudioMass**, and **Jfxr**.
 
 :::note[Want to launch an internal studio from the Asset Catalog?]
-Since `v0.3.0`, all 37 internal studios are unified under **Studios**. Use the **Open Studios →** button in the Asset Catalog header or press `Ctrl+K` to jump straight to any studio.
+The 36 canonical internal studios are unified under **Studios**. Use the **Open Studios →** button in the Asset Catalog header or press `Ctrl+K` to jump straight to any studio.
 :::
