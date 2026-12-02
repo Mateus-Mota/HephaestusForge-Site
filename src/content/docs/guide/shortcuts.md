@@ -16,7 +16,7 @@ Master these shortcuts to move between your GDD, Kanban board, 36 Studios, and t
 | `?` *(top bar)* | Open contextual in-app help for the active screen |
 
 :::tip[Command Palette is the fastest way into any Studio]
-Instead of scrolling through the 37 studios, press `Ctrl + K` and type a few letters like `shader`, `hud`, `sfx`, or `parallax` to open the studio immediately.
+Instead of scrolling through the 36 studios, press `Ctrl + K` and type a few letters like `shader`, `hud`, `sfx`, or `parallax` to open the studio immediately.
 :::
 
 ## GDD Editor (CodeMirror 6)
