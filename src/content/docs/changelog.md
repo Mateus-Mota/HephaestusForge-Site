@@ -13,10 +13,11 @@ description: Release history and key improvements for HephaestusForge.
 - **Studios remember their state**, resizable panels on every screen, and Shader 2D animates sprite sheets.
 
 ### Improvements
+- **Ideation with AI runs only in Claude Code**: the Nova encomenda AI and the studios' "Generate with AI" use Claude Code, the only agent with a verified no-tools, no-MCP mode; other agents still work in the Chat.
 - **Safer AI**: Preview captures only when the app asks, game log capped and marked untrusted, ideation only in a verified no-tools mode, "Connect MCP" asks first, and exporters escape generated code.
 
 ### Fixes
-- HTML5 projects show as HTML5 and Play opens the Preview; Chat text is selectable; saving tuning keeps edits; playtest reports no longer overwrite each other; plus 15+ UI and import fixes.
+- HTML5 projects show as HTML5 and Play opens the Preview; Chat text is selectable; saving tuning keeps edits; playtest reports no longer overwrite each other; plus 15+ fixes across the studios, Preview, AI and import.
 
 ---
 

@@ -13,10 +13,11 @@ description: Histórico de lançamentos e principais melhorias do HephaestusForg
 - **Estúdios que lembram o que foi feito**, painéis redimensionáveis em todas as telas e Shader 2D animando sprite sheets.
 
 ### Melhorias
+- **Ideação com IA só no Claude Code**: a IA da Nova encomenda e o "Gerar com IA" dos estúdios usam o Claude Code, o único agente com modo verificado sem ferramentas e sem MCP; os outros agentes continuam no Chat.
 - **Mais segurança na IA**: capturas do Preview só quando o app pede, log do jogo limitado e marcado como não confiável, ideação só em modo verificado sem ferramentas, "Conectar MCP" com confirmação e exportadores sem injeção de código.
 
 ### Correções
-- Projetos HTML5 aparecem como HTML5 e o Play abre o Preview; texto do Chat selecionável; o tuning salvo não apaga edições; relatos do playtest não se sobrescrevem; e mais de 15 ajustes de interface e importação.
+- Projetos HTML5 aparecem como HTML5 e o Play abre o Preview; texto do Chat selecionável; o tuning salvo não apaga edições; relatos do playtest não se sobrescrevem; e mais de 15 correções nos estúdios, no Preview, na IA e na importação.
 
 ---
 
