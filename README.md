@@ -29,20 +29,18 @@ This repository hosts:
 
 ---
 
-## Downloads (`v0.5.0` — Windows 10/11 x64)
+## Downloads (`v0.6.0` — Windows 10/11 x64)
 
 - **Quick download (NSIS `.exe`):** [hephaestusforge.vercel.app/download](https://hephaestusforge.vercel.app/download)
-- **All installers & SHA-256 checksums:** [Downloads page](https://hephaestusforge.vercel.app/downloads/) | [GitHub Releases](https://github.com/Mateus-Mota/HephaestusForge-Site/releases/tag/v0.5.0)
+- **All installers & SHA-256 checksums:** [Downloads page](https://hephaestusforge.vercel.app/downloads/) | [GitHub Releases](https://github.com/Mateus-Mota/HephaestusForge-Site/releases/tag/v0.6.0)
 
-## Current Development Direction — `v0.6.0`
+## What's in `v0.6.0` — Hybrid PoC: Studios ↔ Preview
 
-The next development milestone focuses on faster browser and HTML5 iteration while preserving the existing support for Godot, Roblox, Raylib and Unity:
-
-- **Browser/HTML5-first workflow:** new projects can explicitly choose Canvas 2D, WebGL, or no 3D library before a 3D stack is introduced.
-- **Optional Web libraries:** the Creation Ritual offers no forced default and lets you choose between no library, Three.js, Babylon.js, Phaser or decide later.
-- **Studios as AI observability:** structured `.forge/*.json` contracts and sidecars help Studios and Preview turn AI-generated work into a visual, adjustable surface.
-- **Resizable workspaces:** the resizing model is being standardized across Chat, Preview split-view, GDD, Kanban, Studios, Project Map and the Creation Ritual.
-- **Richer Creation Ritual:** expanded visual references, camera and shape diagrams, real reference games, and an early project contract help clarify the generated scope.
+- **Playable prototype from the studios:** the Creation Ritual writes the starting `.forge/` data and a playable HTML5 draft that opens in the Preview.
+- **Live tuning and assisted playtest:** tuning applies without a reload, and bug or idea reports capture a screenshot, a clip and the game log into a Kanban task.
+- **AI Agents hub** in Main Menu Settings, with detection, login, MCP and default agent.
+- **Safer AI:** ideation runs only in Claude Code's verified no-tools mode; Preview captures and game logs sent to the AI are limited.
+- **Resizable panels** on every multi-panel screen.
 
 ---
 

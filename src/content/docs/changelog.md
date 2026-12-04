@@ -3,14 +3,21 @@ title: Changelog
 description: Release history and key improvements for HephaestusForge.
 ---
 
-## `v0.6.0` · In development · Browser-first hybrid studios
+## `v0.6.0` (December 2026) · Hybrid PoC: Studios ↔ Preview
 
-### Planned direction
-- **Browser/HTML5 as the current tactical focus:** faster AI-assisted iteration and Preview workflows without changing the workbench's multi-engine identity.
-- **Explicit optional Web library selection:** the Creation Ritual offers no library, Three.js, Babylon.js, Phaser or “decide later,” with no 3D library forced by default.
-- **Studios as a visual view of AI work:** `.forge/*.json` contracts and Studio sidecars connect generated assets, tuning and preview behavior to inspectable visual controls.
-- **Resizable panels across the app:** standardized drag handles and persisted widths for Chat, Preview split-view, GDD, Kanban, Studios, Project Map and the Creation Ritual.
-- **Expanded Creation Ritual:** richer visual references for shape and camera, real reference games, and an early project summary/contract before forging.
+### New
+- **Playable prototype from the studios**: forging a project, the Creation Ritual writes the starting data in `.forge/` and a playable HTML5 draft that opens straight in the Preview.
+- **Live tuning and assisted playtest in the Preview**: tuning applies to the running game without a reload, AI (Vibe Code) on the side, and "Report bug" or "Report idea" capture a screenshot, a short clip and the game log into a Kanban task.
+- **Richer Nova encomenda**: guided interview, loop and hook variations, art direction with reference images, and a searchable, grouped Ritual library.
+- **AI Agents hub** in Main Menu Settings, with detection, login, MCP and default agent; GitHub Copilot CLI, Cline and Freebuff join the catalog.
+- **Studios remember their state**, resizable panels on every screen, and Shader 2D animates sprite sheets.
+
+### Improvements
+- **Ideation with AI runs only in Claude Code**: the Nova encomenda AI and the studios' "Generate with AI" use Claude Code, the only agent with a verified no-tools, no-MCP mode; other agents still work in the Chat.
+- **Safer AI**: Preview captures only when the app asks, game log capped and marked untrusted, ideation only in a verified no-tools mode, "Connect MCP" asks first, and exporters escape generated code.
+
+### Fixes
+- HTML5 projects show as HTML5 and Play opens the Preview; Chat text is selectable; saving tuning keeps edits; playtest reports no longer overwrite each other; plus 15+ fixes across the studios, Preview, AI and import.
 
 ---
 

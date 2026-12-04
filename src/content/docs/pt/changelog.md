@@ -3,14 +3,21 @@ title: Changelog
 description: Histórico de lançamentos e principais melhorias do HephaestusForge.
 ---
 
-## `v0.6.0` · Em desenvolvimento · Estúdios híbridos com foco em Browser
+## `v0.6.0` (Dezembro 2026) · PoC Híbrida: Estúdios ↔ Preview
 
-### Direção planejada
-- **Browser/HTML5 como foco tático atual:** iteração assistida por IA e Preview mais rápidos, sem abandonar o suporte multi-engine da plataforma.
-- **Biblioteca Web opcional escolhida explicitamente:** o Ritual oferece nenhuma biblioteca, Three.js, Babylon.js, Phaser ou “decidir depois”, sem impor uma biblioteca 3D por padrão.
-- **Estúdios como visor visual da IA:** contratos `.forge/*.json` e arquivos laterais dos Estúdios conectam assets, tuning e Preview ao que a IA gera no projeto.
-- **Painéis redimensionáveis em toda a aplicação:** divisórias arrastáveis e larguras persistidas no Chat, Preview dividido, GDD, Kanban, Estúdios, Mapa e Ritual de criação.
-- **Ritual de criação expandido:** referências visuais de forma e câmera, jogos reais de referência e resumo/contrato inicial antes de forjar o projeto.
+### Novidades
+- **Protótipo jogável a partir dos estúdios**: ao forjar um projeto, o Ritual cria os dados iniciais em `.forge/` e um rascunho jogável em HTML5 que abre direto no Preview.
+- **Ajuste ao vivo e playtest assistido no Preview**: tuning aplicado no jogo sem recarregar, IA (Vibe Code) ao lado, e "Relatar bug" ou "Relatar ideia" com print, clipe e log que viram tarefa no Kanban.
+- **Nova encomenda mais completa**: entrevista guiada, variações de loop e gancho, direção de arte com imagens de referência e Biblioteca do Ritual com busca e grupos.
+- **Central de Agentes de IA** nas Configurações do Menu principal, com detecção, login, MCP e agente padrão; GitHub Copilot CLI, Cline e Freebuff entram no catálogo.
+- **Estúdios que lembram o que foi feito**, painéis redimensionáveis em todas as telas e Shader 2D animando sprite sheets.
+
+### Melhorias
+- **Ideação com IA só no Claude Code**: a IA da Nova encomenda e o "Gerar com IA" dos estúdios usam o Claude Code, o único agente com modo verificado sem ferramentas e sem MCP; os outros agentes continuam no Chat.
+- **Mais segurança na IA**: capturas do Preview só quando o app pede, log do jogo limitado e marcado como não confiável, ideação só em modo verificado sem ferramentas, "Conectar MCP" com confirmação e exportadores sem injeção de código.
+
+### Correções
+- Projetos HTML5 aparecem como HTML5 e o Play abre o Preview; texto do Chat selecionável; o tuning salvo não apaga edições; relatos do playtest não se sobrescrevem; e mais de 15 correções nos estúdios, no Preview, na IA e na importação.
 
 ---
 
