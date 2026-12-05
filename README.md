@@ -34,13 +34,13 @@ This repository hosts:
 - **Quick download (NSIS `.exe`):** [hephaestusforge.vercel.app/download](https://hephaestusforge.vercel.app/download)
 - **All installers & SHA-256 checksums:** [Downloads page](https://hephaestusforge.vercel.app/downloads/) | [GitHub Releases](https://github.com/Mateus-Mota/HephaestusForge-Site/releases/tag/v0.7.0)
 
-## What's in `v0.7.0` — Hybrid PoC: Studios ↔ Preview
+## What's in `v0.7.0` — Data with Contracts and Parallel Agents
 
-- **Playable prototype from the studios:** the Creation Ritual writes the starting `.forge/` data and a playable HTML5 draft that opens in the Preview.
-- **Live tuning and assisted playtest:** tuning applies without a reload, and bug or idea reports capture a screenshot, a clip and the game log into a Kanban task.
-- **AI Agents hub** in Main Menu Settings, with detection, login, MCP and default agent.
-- **Safer AI:** ideation runs only in Claude Code's verified no-tools mode; Preview captures and game logs sent to the AI are limited.
-- **Resizable panels** on every multi-panel screen.
+- **Run a Kanban card with AI and review it on screen:** the agent works in an isolated worktree, and the review (Visual, Diff, Log) lets you integrate, ask for a change or discard.
+- **Agent Hub with parallel slots:** up to 2 AI agents at once by default (1 to 4 in Settings), each with live output and its own Cancel.
+- **AI edits studio data by contract:** MCP tools read and write `.forge/` data, check it against the studio's contract and refuse stale overwrites; agents also create tasks, write docs and list project ids.
+- **Kanban with milestones, disciplines and a side inspector**, plus "Break GDD into cards".
+- **Preview reads the project's data by contract**, including the Dungeon Generator's level map.
 
 ---
 
