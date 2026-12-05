@@ -3,6 +3,23 @@ title: Changelog
 description: Histórico de lançamentos e principais melhorias do HephaestusForge.
 ---
 
+## `v0.7.0` (Dezembro 2026) · Dados com Contrato e Agentes em Paralelo
+
+### Novidades
+- **Rodar um card do Kanban com IA e revisar pela tela**: escolha o agente e o papel do card, clique em "Executar com IA" e o agente trabalha num worktree isolado. No fim, a revisão mostra as abas Visual, Diff e Log, com Integrar no projeto, Pedir ajuste e Descartar; "Concluir card" é um passo separado.
+- **Hub de Agentes com slots paralelos**: até 2 agentes de IA ao mesmo tempo por padrão (de 1 a 4 nas Configurações), cada um com estado, card, worktree, tempo, saída ao vivo e cancelamento próprio, e o botão "N agentes ativos" na barra de cima.
+- **A IA edita os dados dos estúdios sem quebrar o contrato**: novas ferramentas MCP leem e gravam tuning, missões, diálogos e afixos de itens em `.forge/`, conferem o JSON contra o contrato do estúdio antes de gravar e recusam sobrescrever um arquivo que mudou desde a leitura da IA. Os agentes também criam tarefas no Kanban, escrevem documentos e listam os ids do projeto.
+- **Kanban com milestones, disciplinas e inspetor lateral**, e **Quebrar GDD em cards**: a IA lê o GDD em modo só leitura e propõe cards; só os que você marcar são criados.
+- **A IA sugere kits na Nova encomenda, com o motivo**, e **entrevistas por região** para Áudio, Narrativa e Game Feel & Economia.
+- **O Preview lê os dados do projeto pelo contrato**: o runtime HTML5 valida tuning, itens, missões e mapas, e o mapa de fase do Dungeon Generator chega ao Preview e à IA.
+- **Radar de Ferramentas**: LDtk, Pixelorama, Laigter, Material Maker, Blockbench, Dust3D, Goxel, Rigby2D, Bfxr, Furnace, vvd.world e Chickxel, cada um com uma ideia para o HephaestusForge.
+
+### Correções
+- "Executar com IA" num projeto sem git pede confirmação antes, e o card ganha "Revisar" com "Concluir card" e "Voltar para A fazer".
+- Missões, Árvore de Habilidades, Loot Table, Parallax 2D, Behavior Tree, Hitbox & Hurtbox, Dungeon Generator, World Map, Conquistas e Menu de Configurações reabrem o que salvaram; o Chat avisa quando o agente escolhido não está instalado.
+
+---
+
 ## `v0.6.0` (Dezembro 2026) · PoC Híbrida: Estúdios ↔ Preview
 
 ### Novidades
