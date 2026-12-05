@@ -3,6 +3,23 @@ title: Changelog
 description: Release history and key improvements for HephaestusForge.
 ---
 
+## `v0.7.0` (December 2026) · Data with Contracts and Parallel Agents
+
+### New
+- **Run a Kanban card with AI and review it on screen**: pick the card's agent and role, click "Run with AI", and the agent works in an isolated worktree. When it finishes, the review shows Visual, Diff and Log tabs, with Integrate into project, Ask for a change and Discard; "Complete card" is a separate step.
+- **Agent Hub with parallel slots**: up to 2 AI agents at once by default (1 to 4 in Settings), each with its state, card, worktree, elapsed time, live output and its own Cancel, plus an "N active agents" button in the top bar.
+- **AI edits studio data without breaking its contract**: new MCP tools read and write tuning, quests, dialogues and item affixes in `.forge/`, check the JSON against the studio's contract before saving, and refuse to overwrite a file that changed since the AI read it. Agents can also create Kanban tasks, write docs and list the project's ids.
+- **Kanban with milestones, disciplines and a side inspector**, and **Break GDD into cards**: the AI reads the GDD in read-only mode and proposes cards; only the ones you tick are created.
+- **AI suggests kits in Nova encomenda, with the reason**, and **region interviews** for Audio, Narrative and Game Feel & Economy.
+- **Preview reads the project's data by contract**: the HTML5 runtime validates tuning, items, quests and maps, and the Dungeon Generator's level map reaches the Preview and the AI.
+- **Tool Radar**: LDtk, Pixelorama, Laigter, Material Maker, Blockbench, Dust3D, Goxel, Rigby2D, Bfxr, Furnace, vvd.world and Chickxel, each with an idea for HephaestusForge.
+
+### Fixes
+- "Run with AI" in a project without git asks first, and the card gets a "Review" with "Complete card" and "Back to To do".
+- Quests, Skill Tree, Loot Table, Parallax 2D, Behavior Tree, Hitbox & Hurtbox, Dungeon Generator, World Map, Achievements and Settings Menu reopen what they saved; the Chat warns when the chosen agent isn't installed.
+
+---
+
 ## `v0.6.0` (December 2026) · Hybrid PoC: Studios ↔ Preview
 
 ### New
