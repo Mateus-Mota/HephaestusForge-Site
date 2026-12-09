@@ -3,6 +3,18 @@ title: Changelog
 description: Histórico de lançamentos e principais melhorias do HephaestusForge.
 ---
 
+## `v0.7.1` (Dezembro 2026) · Correções do Hub de Agentes
+
+Patch da série **v0.7**: logs mais fáceis de ler, avisos de ferramenta mais discretos e respostas formatadas no Hub de Agentes, progresso ao descartar uma revisão, fim dos workspaces repetidos e uma busca utilizável no Radar de Ferramentas.
+
+### Correções
+- **Hub de Agentes: falha de ferramenta contornada aparece como aviso discreto**: no log, a etapa que falhou mas não derrubou a execução fica em âmbar com o detalhe ao clicar; a caixa vermelha fica reservada para o erro que encerra o run.
+- **Hub de Agentes: a resposta final do agente aparece formatada**: negrito, código e listas são renderizados como no Chat, e HTML vindo do agente continua aparecendo como texto.
+- **Hub de Agentes: falha de uma ferramenta não vira mais erro do run**: o log separa o comando que falhou do erro que encerra a execução.
+- **Revisão do agente: descartar mostra progresso**: depois de confirmar, o botão vira "Descartando…" e as outras ações ficam desativadas até terminar; se falhar, elas voltam e o erro aparece.
+- **Configurações: cada projeto aparece uma vez só na lista de workspaces**: caminhos repetidos (barras ou maiúsculas diferentes no Windows) são unificados, mantendo a entrada mais recente.
+- **Radar de Ferramentas: o campo de busca tem largura para ler o texto**: os chips de categoria agora rolam na horizontal.
+
 ## `v0.7.0` (Dezembro 2026) · Dados com Contrato e Agentes em Paralelo
 
 ### Novidades
