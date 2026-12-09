@@ -29,18 +29,19 @@ This repository hosts:
 
 ---
 
-## Downloads (`v0.7.0` — Windows 10/11 x64)
+## Downloads (`v0.7.1` — Windows 10/11 x64)
 
 - **Quick download (NSIS `.exe`):** [hephaestusforge.vercel.app/download](https://hephaestusforge.vercel.app/download)
-- **All installers & SHA-256 checksums:** [Downloads page](https://hephaestusforge.vercel.app/downloads/) | [GitHub Releases](https://github.com/Mateus-Mota/HephaestusForge-Site/releases/tag/v0.7.0)
+- **All installers & SHA-256 checksums:** [Downloads page](https://hephaestusforge.vercel.app/downloads/) | [GitHub Releases](https://github.com/Mateus-Mota/HephaestusForge-Site/releases/tag/v0.7.1)
 
-## What's in `v0.7.0` — Data with Contracts and Parallel Agents
+## What's in `v0.7.1` — Agent Hub fixes
 
-- **Run a Kanban card with AI and review it on screen:** the agent works in an isolated worktree, and the review (Visual, Diff, Log) lets you integrate, ask for a change or discard.
-- **Agent Hub with parallel slots:** up to 2 AI agents at once by default (1 to 4 in Settings), each with live output and its own Cancel.
-- **AI edits studio data by contract:** MCP tools read and write `.forge/` data, check it against the studio's contract and refuse stale overwrites; agents also create tasks, write docs and list project ids.
-- **Kanban with milestones, disciplines and a side inspector**, plus "Break GDD into cards".
-- **Preview reads the project's data by contract**, including the Dungeon Generator's level map.
+Patch release for the v0.7 series, fixes only:
+
+- **Agent Hub:** a tool failure the agent recovers from shows as a quiet amber warning instead of a red run error, and the agent's final answer is rendered with formatting.
+- **Agent review:** Discard now shows progress and disables the buttons until it finishes.
+- **Settings:** each project appears once in the workspace list.
+- **Tool Radar:** the search field is wide enough to read, and the category chips scroll sideways.
 
 ---
 

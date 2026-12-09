@@ -3,6 +3,18 @@ title: Changelog
 description: Release history and key improvements for HephaestusForge.
 ---
 
+## `v0.7.1` (December 2026) · Agent Hub fixes
+
+Patch for the **v0.7** series: easier-to-read logs, quieter tool warnings and formatted answers in the Agent Hub, progress when discarding a review, no more duplicate workspaces, and a usable Tool Radar search.
+
+### Fixes
+- **Agent Hub: a recovered tool failure is a quiet warning**: in the log, a step that failed but did not stop the run turns amber with details on click; the red box stays for the error that ends a run.
+- **Agent Hub: the agent's final answer is formatted**: bold, code and lists render as in Chat, and HTML coming from the agent still shows as text.
+- **Agent Hub: a failing tool no longer becomes a run error**: the log separates the command that failed from the error that ends the run.
+- **Agent review: Discard shows progress**: after you confirm, the button becomes "Discarding…" and the other actions are disabled until it ends; if it fails, they come back with the error.
+- **Settings: each project shows once in the workspace list**: repeated paths (different slashes or letter case on Windows) are merged, keeping the most recent entry.
+- **Tool Radar: the search field is wide enough to read**: category chips now scroll sideways.
+
 ## `v0.7.0` (December 2026) · Data with Contracts and Parallel Agents
 
 ### New
