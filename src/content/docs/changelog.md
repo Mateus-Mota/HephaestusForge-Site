@@ -3,6 +3,34 @@ title: Changelog
 description: Release history and key improvements for HephaestusForge.
 ---
 
+## `v0.8.0` (December 2026) · Creation Studios, Asset Library and Contracts v2
+
+First stable release of the **v0.8** series. It brings the Asset Library to the main menu, a much bigger SFX synthesizer, a complete 2D Skeleton Studio with Godot 4 export, an embedded terminal, AI by API key in ideation and the new data contracts (level maps, chiptune songs and task schema 1.2.0).
+
+### New
+- **Asset Library on the main menu**: browse, import (.zip or folder) and reuse your resource library from the start screen and from the PoC Preview. The app remembers the library folder.
+- **2D Skeleton Studio, Setup and Animate modes**: build the rig with bones and images in slots, animate with easing, FK pose and bone editing, and export to Godot 4 (a Sprite2D per slot with position and scale tracks), plus two-bone IK with angle limits and a Spine JSON 4.2 export.
+- **SFX Synthesizer**: filters and effects, mutate with a seed, locks per parameter, history and a bank of sounds.
+- **Level map contract v2**: a pure level model, an LDtk 1.5 converter, entity types per project and a dungeon generator that hands over a ready level.
+- **Tracker and chiptune with instruments and effects**: exports for Godot, raylib and Unity, and a WAV per channel.
+- **Embedded terminal** inside the app, and **AI by API key in ideation**.
+- **Kanban**: priority, Human and Escalated badges (task schema 1.2.0), dependencies between cards, structured search with saved filters, and agents that ask for the next card through MCP.
+- **Image and pixel-art tools**: normal maps from a sprite or in batch, procedural textures, image pixelizing, layered PSD reader, MagicaVoxel .vox in the 3D viewer, Aseprite tags as animations and .hex / .gpl palettes.
+- **Tool Radar**: 50 new tools and skills, each with an idea for HephaestusForge.
+- **Living main menu**: recent projects as 3D cartridges and an ambient aura that follows the project colors.
+
+### Fixes
+- GDD Zen mode now covers the header and shows "Exit (Esc)".
+- ForgePong task IDs follow the Kanban contract, so cards of the template can be moved and edited.
+- "Initialize Git repository" button in the Git inspector when the workspace has no repository.
+- Asset Library shows why an import is blocked when the name (or CC-BY author) is missing.
+- "Nova encomenda" opens the forge step from the top, and interface messages were made clearer.
+
+### Security
+- Rust dependencies with known flaws were updated (including SQLite 3.54.1), GDD and print HTML go through a single sanitizer, and the project's CI now audits dependencies and scans for secrets.
+
+This is `v0.8.0-beta.1` with no code changes: the beta passed QA (3,868 front-end tests, Rust tests and clippy, schemas and the main screens) and only got the final number.
+
 ## `v0.7.1` (December 2026) · Agent Hub fixes
 
 Patch for the **v0.7** series: easier-to-read logs, quieter tool warnings and formatted answers in the Agent Hub, progress when discarding a review, no more duplicate workspaces, and a usable Tool Radar search.
