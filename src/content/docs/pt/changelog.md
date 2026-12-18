@@ -3,6 +3,34 @@ title: Changelog
 description: Histórico de lançamentos e principais melhorias do HephaestusForge.
 ---
 
+## `v0.8.0` (Dezembro 2026) · Estúdios de Criação, Acervo e Contratos v2
+
+Primeira versão estável da série **v0.8**. Traz o Acervo de assets para o menu principal, um Sintetizador de SFX bem maior, o Skeleton 2D completo com export para Godot 4, um terminal embutido, IA por chave de API na ideação e os novos contratos de dados (mapas de fase, músicas chiptune e tarefas 1.2.0).
+
+### Novidades
+- **Acervo de assets no menu principal**: navegue, importe (.zip ou pasta) e reaproveite a sua biblioteca de recursos pela tela inicial e pelo Preview de PoCs. O app guarda a pasta da biblioteca.
+- **Skeleton 2D nos modos Setup e Animate**: monte o rig com ossos e imagens nos slots, anime posição, rotação e escala com curvas de easing, pose FK e edição de ossos, e exporte para Godot 4 (um Sprite2D por slot com trilhas de posição e escala).
+- **Sintetizador de SFX**: filtros e efeitos, mutar com seed, cadeados por parâmetro, histórico e banco de sons.
+- **Contrato de mapa de fase v2**: camadas IntGrid, tiles automáticos por regra e entidades com campos tipados, tipos de entidade por projeto e um modelo puro da fase para pintar, mover e editar.
+- **Chiptune com instrumentos e efeitos**: instrumentos reutilizáveis (envelope de volume, arpejo, duty, vibrato), efeitos por passo no motor do tracker e exportação de um WAV por canal.
+- **Terminal embutido** no app e **IA por chave de API na ideação**.
+- **Kanban**: selo de prioridade, marca Humano e selo Escalado (schema de tarefa 1.2.0), dependências entre cards, busca estruturada com filtros salvos e agentes que pedem o próximo card pelo MCP.
+- **Ferramentas de imagem e pixel art**: normal map a partir de um sprite ou em lote, texturas procedurais, pixelização de imagem, leitor de PSD em camadas, .vox do MagicaVoxel no visualizador 3D, tags do Aseprite como animações e paletas .hex / .gpl.
+- **Radar de Ferramentas**: 50 ferramentas e skills novas, cada uma com uma ideia para o HephaestusForge.
+- **Menu principal vivo**: projetos recentes em cartuchos 3D e uma aura de ambiente que segue as cores do projeto.
+
+### Correções
+- O Modo Zen do GDD agora cobre o cabeçalho e mostra "Sair (Esc)".
+- Os IDs das tarefas do ForgePong seguem o contrato do Kanban, então os cards do template podem ser movidos e editados.
+- Botão "Inicializar repositório Git" no inspetor Git quando o workspace não tem repositório.
+- O Acervo mostra o motivo do bloqueio ao importar quando falta o nome (ou o autor, em CC-BY).
+- A "Nova encomenda" abre a etapa da bigorna do topo, e as mensagens da interface ficaram mais claras.
+
+### Segurança
+- Dependências Rust com falhas conhecidas foram atualizadas (incluindo o SQLite 3.54.1), o HTML do GDD e da impressão passa por um sanitizador único, e o CI do projeto agora audita dependências e procura segredos.
+
+É o `v0.8.0-beta.1` sem mudanças de código: o beta passou no QA (3.868 testes do front, testes e clippy do Rust, schemas e telas principais) e ganhou só o número final.
+
 ## `v0.7.1` (Dezembro 2026) · Correções do Hub de Agentes
 
 Patch da série **v0.7**: logs mais fáceis de ler, avisos de ferramenta mais discretos e respostas formatadas no Hub de Agentes, progresso ao descartar uma revisão, fim dos workspaces repetidos e uma busca utilizável no Radar de Ferramentas.

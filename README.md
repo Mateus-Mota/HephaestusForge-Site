@@ -29,19 +29,20 @@ This repository hosts:
 
 ---
 
-## Downloads (`v0.7.1` — Windows 10/11 x64)
+## Downloads (`v0.8.0` — Windows 10/11 x64)
 
 - **Quick download (NSIS `.exe`):** [hephaestusforge.vercel.app/download](https://hephaestusforge.vercel.app/download)
-- **All installers & SHA-256 checksums:** [Downloads page](https://hephaestusforge.vercel.app/downloads/) | [GitHub Releases](https://github.com/Mateus-Mota/HephaestusForge-Site/releases/tag/v0.7.1)
+- **All installers & SHA-256 checksums:** [Downloads page](https://hephaestusforge.vercel.app/downloads/) | [GitHub Releases](https://github.com/Mateus-Mota/HephaestusForge-Site/releases/tag/v0.8.0)
 
-## What's in `v0.7.1` — Agent Hub fixes
+## What's in `v0.8.0` — Creation Studios, Asset Library and Contracts v2
 
-Patch release for the v0.7 series, fixes only:
+First stable release of the v0.8 series:
 
-- **Agent Hub:** a tool failure the agent recovers from shows as a quiet amber warning instead of a red run error, and the agent's final answer is rendered with formatting.
-- **Agent review:** Discard now shows progress and disables the buttons until it finishes.
-- **Settings:** each project appears once in the workspace list.
-- **Tool Radar:** the search field is wide enough to read, and the category chips scroll sideways.
+- **Asset Library** on the main menu and in the PoC Preview, with .zip and folder import.
+- **2D Skeleton Studio** with Setup and Animate modes and Godot 4 export.
+- **SFX Synthesizer** with filters, effects, seeded mutation, locks, history and a sound bank.
+- **Data contracts v2**: level maps, chiptune songs with instruments and effects, and task schema 1.2.0 in the Kanban.
+- **Embedded terminal** and **AI by API key** in ideation.
 
 ---
 
