@@ -9,10 +9,10 @@ Primeira versão estável da série **v0.8**. Traz o Acervo de assets para o men
 
 ### Novidades
 - **Acervo de assets no menu principal**: navegue, importe (.zip ou pasta) e reaproveite a sua biblioteca de recursos pela tela inicial e pelo Preview de PoCs. O app guarda a pasta da biblioteca.
-- **Skeleton 2D nos modos Setup e Animate**: monte o rig com ossos e imagens nos slots, anime com easing, pose FK e edição de ossos, e exporte para Godot 4 (um Sprite2D por slot com trilhas de posição e escala), além de IK de dois ossos com limite de ângulo e export para Spine JSON 4.2.
+- **Skeleton 2D nos modos Setup e Animate**: monte o rig com ossos e imagens nos slots, anime posição, rotação e escala com curvas de easing, pose FK e edição de ossos, e exporte para Godot 4 (um Sprite2D por slot com trilhas de posição e escala).
 - **Sintetizador de SFX**: filtros e efeitos, mutar com seed, cadeados por parâmetro, histórico e banco de sons.
-- **Contrato de mapa de fase v2**: modelo puro da fase, conversor LDtk 1.5, tipos de entidade por projeto e gerador de dungeons que entrega a fase pronta.
-- **Tracker e chiptune com instrumentos e efeitos**: exports para Godot, raylib e Unity, e um WAV por canal.
+- **Contrato de mapa de fase v2**: camadas IntGrid, tiles automáticos por regra e entidades com campos tipados, tipos de entidade por projeto e um modelo puro da fase para pintar, mover e editar.
+- **Chiptune com instrumentos e efeitos**: instrumentos reutilizáveis (envelope de volume, arpejo, duty, vibrato), efeitos por passo no motor do tracker e exportação de um WAV por canal.
 - **Terminal embutido** no app e **IA por chave de API na ideação**.
 - **Kanban**: selo de prioridade, marca Humano e selo Escalado (schema de tarefa 1.2.0), dependências entre cards, busca estruturada com filtros salvos e agentes que pedem o próximo card pelo MCP.
 - **Ferramentas de imagem e pixel art**: normal map a partir de um sprite ou em lote, texturas procedurais, pixelização de imagem, leitor de PSD em camadas, .vox do MagicaVoxel no visualizador 3D, tags do Aseprite como animações e paletas .hex / .gpl.

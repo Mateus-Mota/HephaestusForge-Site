@@ -9,10 +9,10 @@ First stable release of the **v0.8** series. It brings the Asset Library to the 
 
 ### New
 - **Asset Library on the main menu**: browse, import (.zip or folder) and reuse your resource library from the start screen and from the PoC Preview. The app remembers the library folder.
-- **2D Skeleton Studio, Setup and Animate modes**: build the rig with bones and images in slots, animate with easing, FK pose and bone editing, and export to Godot 4 (a Sprite2D per slot with position and scale tracks), plus two-bone IK with angle limits and a Spine JSON 4.2 export.
+- **2D Skeleton Studio, Setup and Animate modes**: build the rig with bones and images in slots, animate position, rotation and scale with easing curves, FK pose and bone editing, and export to Godot 4 (a Sprite2D per slot with position and scale tracks).
 - **SFX Synthesizer**: filters and effects, mutate with a seed, locks per parameter, history and a bank of sounds.
-- **Level map contract v2**: a pure level model, an LDtk 1.5 converter, entity types per project and a dungeon generator that hands over a ready level.
-- **Tracker and chiptune with instruments and effects**: exports for Godot, raylib and Unity, and a WAV per channel.
+- **Level map contract v2**: IntGrid layers, rule-based auto-tiling and entities with typed fields, entity types per project, and a pure level model to paint, move and edit them.
+- **Chiptune with instruments and effects**: reusable instruments (volume envelope, arpeggio, duty, vibrato), per-step effects in the tracker engine, and a WAV export per channel.
 - **Embedded terminal** inside the app, and **AI by API key in ideation**.
 - **Kanban**: priority, Human and Escalated badges (task schema 1.2.0), dependencies between cards, structured search with saved filters, and agents that ask for the next card through MCP.
 - **Image and pixel-art tools**: normal maps from a sprite or in batch, procedural textures, image pixelizing, layered PSD reader, MagicaVoxel .vox in the 3D viewer, Aseprite tags as animations and .hex / .gpl palettes.

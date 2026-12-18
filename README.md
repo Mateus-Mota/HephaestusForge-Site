@@ -39,9 +39,9 @@ This repository hosts:
 First stable release of the v0.8 series:
 
 - **Asset Library** on the main menu and in the PoC Preview, with .zip and folder import.
-- **2D Skeleton Studio** with Setup and Animate modes, IK and Godot 4 / Spine JSON export.
+- **2D Skeleton Studio** with Setup and Animate modes and Godot 4 export.
 - **SFX Synthesizer** with filters, effects, seeded mutation, locks, history and a sound bank.
-- **Data contracts v2**: level maps (with an LDtk converter), chiptune songs with instruments and effects, and task schema 1.2.0 in the Kanban.
+- **Data contracts v2**: level maps, chiptune songs with instruments and effects, and task schema 1.2.0 in the Kanban.
 - **Embedded terminal** and **AI by API key** in ideation.
 
 ---
