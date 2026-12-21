@@ -6,3 +6,6 @@ contact_links:
   - name: Downloads (Latest Windows Installers)
     url: https://hephaestusforge.vercel.app/downloads/
     about: Download the latest official NSIS (.exe) or MSI installer.
+  - name: Community Discussions (Q&A, Ideas & Showcase)
+    url: https://github.com/Mateus-Mota/HephaestusForge-Site/discussions
+    about: Ask questions, discuss new studio ideas, or share games built with HephaestusForge.
