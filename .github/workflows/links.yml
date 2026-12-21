@@ -1,0 +1,32 @@
+name: Weekly Link Check
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lychee:
+    name: Check external & internal links (lychee)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run lychee link checker
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --verbose
+            --max-retries 2
+            --retry-wait-time 2
+            --accept 200,204,206,403,429
+            --exclude "http://localhost"
+            --exclude "http://127.0.0.1"
+            --exclude "https://vercel.com/"
+            README.md src/content/docs src/data/release.ts vercel.json
+          fail: true
