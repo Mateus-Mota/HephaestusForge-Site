@@ -11,7 +11,8 @@ const prefix = isPt ? '/pt' : '';
 
 const copy = isPt
   ? {
-      tagline: '100% Local-First • File-over-App • Zero Telemetria • Pronto para Godot 4',
+      tagline: '100% Local-First • File-over-App • Zero Telemetria no App • Pronto para Godot 4',
+      privacy: 'O app desktop não envia telemetria. Este site usa Vercel Analytics e Speed Insights (sem cookies) para métricas agregadas de acesso e desempenho.',
       links: [
         { label: 'Primeiros Passos', href: `${prefix}/guide/getting-started/` },
         { label: 'Catálogo de Estúdios', href: `${prefix}/guide/studios-catalog/` },
@@ -24,7 +25,8 @@ const copy = isPt
       ],
     }
   : {
-      tagline: '100% Local-First • File-over-App • Zero Telemetry • Godot 4 Ready',
+      tagline: '100% Local-First • File-over-App • Zero App Telemetry • Godot 4 Ready',
+      privacy: 'The desktop app sends zero telemetry. This website uses cookie-less Vercel Analytics and Speed Insights for aggregated traffic and performance metrics.',
       links: [
         { label: 'Quick Start', href: `${prefix}/guide/getting-started/` },
         { label: 'Studios Catalog', href: `${prefix}/guide/studios-catalog/` },
@@ -52,4 +54,5 @@ const copy = isPt
       <a href={item.href}>{item.label}</a>
     ))}
   </nav>
+  <p class="forge-footer__privacy">{copy.privacy}</p>
 </footer>

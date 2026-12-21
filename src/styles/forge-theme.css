@@ -452,6 +452,12 @@ button:focus-visible {
   color: var(--sl-color-accent-high);
 }
 
+.forge-footer__privacy {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--sl-color-gray-3);
+}
+
 /* Badges abaixo do Hero */
 .forge-badges {
   display: flex;
