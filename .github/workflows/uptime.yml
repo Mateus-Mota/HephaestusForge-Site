@@ -1,0 +1,54 @@
+name: Site & Download Uptime Check
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  uptime:
+    name: Verify site pages and /download redirect
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check core pages return HTTP 200
+        shell: bash
+        run: |
+          set -euo pipefail
+          for url in \
+            "https://hephaestusforge.vercel.app/" \
+            "https://hephaestusforge.vercel.app/downloads/" \
+            "https://hephaestusforge.vercel.app/pt/downloads/" \
+            "https://github.com/Mateus-Mota/HephaestusForge-Site/discussions"; do
+            code=$(curl -sS -L --max-time 20 -o /dev/null -w "%{http_code}" "$url")
+            echo "$code $url"
+            test "$code" -eq 200
+          done
+
+      - name: Check /download redirect resolves to Windows installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          initial_headers=$(curl -sS -I --max-time 20 "https://hephaestusforge.vercel.app/download")
+          initial_code=$(printf '%s\n' "$initial_headers" | tr -d '\r' | awk 'NR==1{print $2}')
+          location=$(printf '%s\n' "$initial_headers" | tr -d '\r' | awk 'tolower($1)=="location:"{print $2; exit}')
+          echo "Initial /download HTTP status: $initial_code"
+          echo "Redirect Location: $location"
+          test "$initial_code" -eq 302 -o "$initial_code" -eq 307
+          [[ "$location" =~ ^https://github\.com/Mateus-Mota/HephaestusForge-Site/releases/download/.+\.exe$ ]]
+
+          headers=$(curl -fsSLI --max-time 30 "https://hephaestusforge.vercel.app/download")
+          final_url=$(curl -fsSLI --max-time 30 -o /dev/null -w "%{url_effective}" "https://hephaestusforge.vercel.app/download")
+          final_code=$(curl -fsSLI --max-time 30 -o /dev/null -w "%{http_code}" "https://hephaestusforge.vercel.app/download")
+          content_length=$(printf '%s\n' "$headers" | tr -d '\r' | awk 'tolower($1)=="content-length:"{v=$2} END{print v+0}')
+
+          echo "Final status: $final_code"
+          echo "Final host/path: ${final_url%%\?*}"
+          echo "Content-Length: $content_length bytes"
+
+          test "$final_code" -eq 200
+          [[ "$final_url" =~ ^https://([a-z0-9-]+\.)?(github|githubusercontent)\.com/ ]]
+          test "$content_length" -gt 1000000
