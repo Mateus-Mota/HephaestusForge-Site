@@ -28,7 +28,7 @@ jobs:
             test "$code" -eq 200
           done
 
-      - name: Check /download redirect resolves to Windows installer
+      - name: Check /download redirect lands on standby downloads page
         shell: bash
         run: |
           set -euo pipefail
@@ -38,17 +38,8 @@ jobs:
           echo "Initial /download HTTP status: $initial_code"
           echo "Redirect Location: $location"
           test "$initial_code" -eq 302 -o "$initial_code" -eq 307
-          [[ "$location" =~ ^https://github\.com/Mateus-Mota/HephaestusForge-Site/releases/download/.+\.exe$ ]]
+          [[ "$location" == "/downloads/" || "$location" == "https://hephaestusforge.vercel.app/downloads/" ]]
 
-          headers=$(curl -fsSLI --max-time 30 "https://hephaestusforge.vercel.app/download")
-          final_url=$(curl -fsSLI --max-time 30 -o /dev/null -w "%{url_effective}" "https://hephaestusforge.vercel.app/download")
-          final_code=$(curl -fsSLI --max-time 30 -o /dev/null -w "%{http_code}" "https://hephaestusforge.vercel.app/download")
-          content_length=$(printf '%s\n' "$headers" | tr -d '\r' | awk 'tolower($1)=="content-length:"{v=$2} END{print v+0}')
-
+          final_code=$(curl -sS -L --max-time 20 -o /dev/null -w "%{http_code}" "https://hephaestusforge.vercel.app/download")
           echo "Final status: $final_code"
-          echo "Final host/path: ${final_url%%\?*}"
-          echo "Content-Length: $content_length bytes"
-
           test "$final_code" -eq 200
-          [[ "$final_url" =~ ^https://([a-z0-9-]+\.)?(github|githubusercontent)\.com/ ]]
-          test "$content_length" -gt 1000000

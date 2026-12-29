@@ -102,8 +102,8 @@ export default defineConfig({
               slug: 'guide/getting-started',
             },
             {
-              label: 'Downloads (v0.8.0)',
-              translations: { 'pt-BR': 'Downloads (v0.8.0)' },
+              label: 'Downloads (Standby)',
+              translations: { 'pt-BR': 'Downloads (Em standby)' },
               slug: 'downloads',
             },
           ],
