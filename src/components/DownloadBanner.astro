@@ -10,43 +10,37 @@ const { lang = 'en' } = Astro.props;
 const copy =
   lang === 'pt'
     ? {
-        nsisTitle: 'Instalador Windows (.exe)',
-        nsisBadge: `Recomendado • ${RELEASE.nsis.sizePt}`,
-        nsisDesc: 'Instalação rápida por usuário (NSIS). Ideal para uso pessoal no Windows 10/11 x64.',
-        nsisCta: `Baixar Setup .exe (${RELEASE.version})`,
-        msiTitle: 'Pacote Windows Installer (.msi)',
-        msiBadge: `MSI • ${RELEASE.msi.sizePt}`,
-        msiDesc: 'Pacote padrão MSI para instalação gerenciada ou distribuição corporativa.',
-        msiCta: `Baixar Pacote .msi (${RELEASE.version})`,
+        badge: 'Em manutenção • Standby',
+        title: 'Downloads públicos em manutenção',
+        desc: 'A distribuição pública de instaladores está temporariamente em standby enquanto reorganizamos o ciclo do projeto. Não há versão nem prazo anunciados nesta página.',
+        primaryCta: 'Explorar a Wiki',
+        primaryHref: '/pt/guide/getting-started/',
+        secondaryCta: 'Acompanhar no GitHub',
+        secondaryHref: RELEASE.issuesUrl,
       }
     : {
-        nsisTitle: 'Windows Installer (.exe)',
-        nsisBadge: `Recommended • ${RELEASE.nsis.sizeEn}`,
-        nsisDesc: 'Fast per-user NSIS installer. Recommended for Windows 10/11 (x64).',
-        nsisCta: `Download Setup .exe (${RELEASE.version})`,
-        msiTitle: 'Windows Installer Package (.msi)',
-        msiBadge: `MSI • ${RELEASE.msi.sizeEn}`,
-        msiDesc: 'Standard MSI package for managed environments and enterprise deployment.',
-        msiCta: `Download .msi Package (${RELEASE.version})`,
+        badge: 'Under maintenance • Standby',
+        title: 'Public downloads are in maintenance',
+        desc: 'Public installer downloads are temporarily on standby while we reorganize the project cycle. No release version or timeline is promised here.',
+        primaryCta: 'Explore the Wiki',
+        primaryHref: '/guide/getting-started/',
+        secondaryCta: 'Follow on GitHub',
+        secondaryHref: RELEASE.issuesUrl,
       };
 ---
 
 <div class="forge-download-box" id="download">
   <div class="forge-download-card forge-download-card--primary">
-    <span class="forge-badge forge-badge--accent" style="width: fit-content;">{copy.nsisBadge}</span>
-    <strong style="font-size: 1.05rem;">{copy.nsisTitle}</strong>
-    <p style="margin: 0; font-size: 0.88rem; color: var(--sl-color-gray-3);">{copy.nsisDesc}</p>
-    <a class="forge-btn forge-btn--primary" href={RELEASE.nsis.url}>
-      {copy.nsisCta}
-    </a>
-  </div>
-
-  <div class="forge-download-card">
-    <span class="forge-badge" style="width: fit-content;">{copy.msiBadge}</span>
-    <strong style="font-size: 1.05rem;">{copy.msiTitle}</strong>
-    <p style="margin: 0; font-size: 0.88rem; color: var(--sl-color-gray-3);">{copy.msiDesc}</p>
-    <a class="forge-btn forge-btn--secondary" href={RELEASE.msi.url}>
-      {copy.msiCta}
-    </a>
+    <span class="forge-badge forge-badge--accent" style="width: fit-content;">{copy.badge}</span>
+    <strong style="font-size: 1.05rem;">{copy.title}</strong>
+    <p style="margin: 0; font-size: 0.88rem; color: var(--sl-color-gray-3);">{copy.desc}</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.35rem;">
+      <a class="forge-btn forge-btn--primary" href={copy.primaryHref}>
+        {copy.primaryCta}
+      </a>
+      <a class="forge-btn forge-btn--secondary" href={copy.secondaryHref}>
+        {copy.secondaryCta}
+      </a>
+    </div>
   </div>
 </div>

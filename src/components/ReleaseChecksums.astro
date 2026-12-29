@@ -7,59 +7,23 @@ interface Props {
 
 const { lang = 'en' } = Astro.props;
 const isPt = lang === 'pt';
-const checksumsText = `${RELEASE.nsis.sha256}  ${RELEASE.nsis.filename}\n${RELEASE.msi.sha256}  ${RELEASE.msi.filename}`;
-const verifyCmd = `Get-FileHash -Algorithm SHA256 .\\${RELEASE.nsis.filename}`;
 ---
 
-<div class="forge-table-wrap">
-  <table>
-    <thead>
-      <tr>
-        <th>{isPt ? 'Formato' : 'Format'}</th>
-        <th>{isPt ? 'Recomendação' : 'Best For'}</th>
-        <th>{isPt ? 'Download Direto' : 'Direct Download'}</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>{isPt ? 'Instalador NSIS (.exe)' : 'NSIS Installer (.exe)'}</strong></td>
-        <td>
-          {isPt
-            ? `Recomendado para a maioria dos usuários (instalação rápida por usuário, ~${RELEASE.nsis.sizePt})`
-            : `Recommended for most users (fast per-user setup, ~${RELEASE.nsis.sizeEn})`}
-        </td>
-        <td>
-          <a href={RELEASE.nsis.url}>
-            {isPt ? `Baixar ${RELEASE.nsis.filename}` : `Download ${RELEASE.nsis.filename}`}
-          </a>
-        </td>
-      </tr>
-      <tr>
-        <td><strong>{isPt ? 'Pacote Windows Installer (.msi)' : 'Windows Installer (.msi)'}</strong></td>
-        <td>
-          {isPt
-            ? `Recomendado para ambientes corporativos ou deploy via MSI (~${RELEASE.msi.sizePt})`
-            : `Recommended for managed/enterprise environments (~${RELEASE.msi.sizeEn})`}
-        </td>
-        <td>
-          <a href={RELEASE.msi.url}>
-            {isPt ? `Baixar ${RELEASE.msi.filename}` : `Download ${RELEASE.msi.filename}`}
-          </a>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+<div class="forge-download-card forge-download-card--primary" style="margin-block: 1.25rem;">
+  <span class="forge-badge forge-badge--accent" style="width: fit-content;">
+    {isPt ? 'Em manutenção • Standby' : 'Under maintenance • Standby'}
+  </span>
+  <strong style="font-size: 1.05rem;">
+    {isPt ? 'Downloads temporariamente indisponíveis' : 'Downloads temporarily unavailable'}
+  </strong>
+  <p style="margin: 0; font-size: 0.92rem; color: var(--sl-color-gray-3);">
+    {isPt
+      ? 'Os instaladores públicos estão em manutenção/standby no momento. Sem promessa de nova versão ou prazo nesta página.'
+      : 'Public installers are currently in maintenance/standby. No new version or timeline is promised on this page.'}
+  </p>
+  <p style="margin: 0; font-size: 0.88rem; color: var(--sl-color-gray-3);">
+    {isPt ? 'Você pode acompanhar atualizações e relatar problemas em ' : 'You can follow updates and report issues on '}
+    <a href={RELEASE.issuesUrl}>GitHub Issues</a>
+    {isPt ? ' ou explorar a documentação nesta Wiki.' : ' or browse the documentation in this Wiki.'}
+  </p>
 </div>
-
-<p>
-  {isPt ? 'Ver todas as versões públicas em ' : 'Browse all public releases on '}
-  <a href={RELEASE.releasesUrl}>GitHub Releases</a>.
-</p>
-
-<h3>{isPt ? `Checksums SHA-256 (${RELEASE.version})` : `SHA-256 Checksums (${RELEASE.version})`}</h3>
-
-<pre class="forge-code-block"><code>{checksumsText}</code></pre>
-
-<p>{isPt ? 'Verifique no PowerShell:' : 'Verify in PowerShell:'}</p>
-
-<pre class="forge-code-block"><code>{verifyCmd}</code></pre>
